@@ -1,0 +1,44 @@
+# Python 缓存与虚拟环境
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+env/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# 临时下载的便携 Blender（体积大，可随时重新下载，勿入库）
+tools/
+
+# 渲染中间产物与断点续渲缓存（分段视频、原始帧、渲染日志）
+build/
+
+# 渲染输出产物（成片、.blend 工程、音轨、抽帧预览）
+output/*.mp4
+output/*.blend
+output/*.blend1
+output/*.blend2
+output/*.wav
+output/*.exr
+output/storyboard*.jpg
+output/keyframes/
+output/keyframes_glsl/
+output/preview/
+output/blender_preview/
+
+# Blender 自动备份文件
+*.blend1
+*.blend2
+
+# 日志与临时文件
+*.log
+*.tmp
+*.bak
+
+# 系统与编辑器文件
+.DS_Store
+Thumbs.db
+desktop.ini
+.idea/
+.vscode/

@@ -1,0 +1,52 @@
+{
+  "title": "视焦",
+  "subtitle": "THROUGH THE DROP",
+  "fps": 24,
+  "duration_sec": 90.0,
+  "total_frames": 2160,
+  "scene_width": 1600,
+  "scene_height": 900,
+  "output_width": 1920,
+  "output_height": 1080,
+  "lens_focal_mm": 55.0,
+  "sensor_width_mm": 36.0,
+  "water_ior": 1.333,
+  "bokeh_taps_max": 112,
+  "max_blur_px": 78.0,
+  "dof_focus_magnifier": true,
+  "crf": 18,
+  "x264_preset": "fast",
+  "post_defaults": {
+    "tremor": 0.28,
+    "grain": 0.012,
+    "moire": 0.16,
+    "eyepiece": 1.0,
+    "ca": 0.0018
+  },
+  "segments": [
+    [
+      0,
+      360
+    ],
+    [
+      360,
+      720
+    ],
+    [
+      720,
+      1080
+    ],
+    [
+      1080,
+      1440
+    ],
+    [
+      1440,
+      1800
+    ],
+    [
+      1800,
+      2160
+    ]
+  ]
+}
